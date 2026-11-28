@@ -1,0 +1,7 @@
+langchain>=1.2
+langchain-openai>=1.1
+langgraph>=0.4
+requests
+fastapi
+uvicorn
+pydantic>=2
